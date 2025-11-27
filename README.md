@@ -48,17 +48,11 @@ mvn spring-boot:run
 
 Le serveur démarre sur le port 9090.
 
-**✅ PROBLÈME RÉSOLU !**
-- ✅ **Compilation réussie** avec protobuf 3.25.1 et gRPC 1.58.0
-- ✅ **Artifacts téléchargés** automatiquement pour Windows
-- ✅ **Serveur démarré** sur le port 9090
-- ✅ **Classes générées** à partir du fichier .proto
+
 
 ### 2. Client Python
 
-**⚠️ Problème pip détecté - Solutions alternatives :**
-
-#### Option A: Réinstaller pip (recommandé)
+#### Option A: installer pip (recommandé)
 ```bash
 # Télécharger get-pip.py depuis https://bootstrap.pypa.io/get-pip.py
 # Puis exécuter :
@@ -66,9 +60,7 @@ python get-pip.py
 pip install grpcio grpcio-tools
 ```
 
-#### Option B: Utiliser conda (si disponible)
-```bash
-conda install grpcio grpcio-tools
+
 ```
 
 
@@ -82,15 +74,15 @@ python client_python.py
 
 ## Test attendu
 
-Quand vous lancez le client Python, vous devriez voir:
+Quand vous lancez le client Python EN FAISANT python client_python.py , vous devriez voir:
 
 ```
 Server streaming responses:
-Hello Aly #1
-Hello Aly #2
-Hello Aly #3
-Hello Aly #4
-Hello Aly #5
+Hello PAPABNDEV #1
+Hello PAPABNDEV #2
+Hello PAPABNDEV #3
+Hello PAPABNDEV #4
+Hello PAPABNDEV #5
 ```
 
 Chaque message arrive avec un délai de 5 secondes.
